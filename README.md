@@ -30,3 +30,5 @@
     <img src="https://img.shields.io/badge/-Instagram-DF0174?style=flat-square&labelColor=DF0174&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
+
+![snake gif](https://raw.githubusercontent.com/XPZz30/README.md/main/github-snake.gif)
