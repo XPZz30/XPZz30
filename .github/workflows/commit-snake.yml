@@ -1,0 +1,31 @@
+name: Snake game
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Generate snake gif
+        uses: Platane/snk@master
+        with:
+          github_user: 'XPZz30'
+          width: 100
+          height: 100
+          color_snake: '#00FF00'
+          color_food: '#FF0000'
+
+      - name: Commit snake gif
+        uses: EndBug/add-and-commit@v7
+        with:
+          author_name: 'GitHub Actions'
+          author_email: 'actions@github.com'
+          message: 'Generate snake gif'
+          add: 'github-snake.gif'
+
